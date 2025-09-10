@@ -11,7 +11,6 @@ with the **Xception** model as the base.
 -   [Installation](#-installation)
 -   [Model Architecture](#-model-architecture)
 -   [Training](#-training)
--   [Prediction and Visualization](#-prediction-and-visualization)
 -   [Results](#-results)
 -   [License](#-license)
 
